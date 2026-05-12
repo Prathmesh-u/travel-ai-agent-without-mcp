@@ -28,7 +28,7 @@ This module acts as the agent's "eyes and ears." It contains the raw logic for c
 *   **Open-Meteo Integration:** Fetches high-resolution hourly forecasts. We specifically target `precipitation_probability` to feed the agent's risk-assessment logic.
 *   **Decoupling:** By keeping this separate, we can swap LocationIQ for Google Maps or Open-Meteo for AccuWeather without touching the AI's "brain."
 
-### 2. `agent_brain.py` (The Cognitive Layer)
+### 2. `agent.py` (The Cognitive Layer)
 This is where the "AI Engineering" happens. 
 *   **Pydantic AI Agent:** We define an agent with a specific `result_type`. This forces the LLM to output valid JSON that matches our `TravelPlan` class, ensuring the UI never breaks.
 *   **Tool Binding:** The `@agent.tool` decorators "register" our Python functions into the LLM's context. The LLM now "knows" it has the power to check weather and coordinates.
