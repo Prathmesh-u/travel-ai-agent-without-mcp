@@ -4,7 +4,6 @@ from pydantic_ai.models.gemini import GeminiModel
 import os
 import services
 
-# Structured Output for the UI
 class TravelPlan(BaseModel):
     source: str
     destination: str

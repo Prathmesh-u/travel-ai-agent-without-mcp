@@ -12,7 +12,7 @@ async def run_travel_agent():
     query = "Travel from Chennai to Bangalore today. Is it safe from rain?"
     
     max_retries = 3
-    delay = 10  # Start with 10s wait for Free Tier
+    delay = 10  # 10s wait for Free Tier
     
     for i in range(max_retries):
         try:
